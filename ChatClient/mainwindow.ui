@@ -84,14 +84,20 @@ border-radius: 25px;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>1</number>
+       <number>0</number>
       </property>
       <widget class="QWidget" name="chatPage">
        <layout class="QVBoxLayout" name="verticalLayout_3">
         <item>
          <layout class="QGridLayout" name="gridLayout_3">
           <item row="0" column="0">
-           <widget class="QTextEdit" name="roomTextEdit"/>
+           <widget class="QTextEdit" name="roomTextEdit">
+            <property name="font">
+             <font>
+              <pointsize>9</pointsize>
+             </font>
+            </property>
+           </widget>
           </item>
           <item row="0" column="1">
            <widget class="QListWidget" name="userListWidget">
@@ -202,10 +208,22 @@ border-radius: 25px;
               </widget>
              </item>
              <item row="0" column="1">
-              <widget class="QLineEdit" name="serverEdit"/>
+              <widget class="QLineEdit" name="serverEdit">
+               <property name="font">
+                <font>
+                 <pointsize>10</pointsize>
+                </font>
+               </property>
+              </widget>
              </item>
              <item row="1" column="1">
-              <widget class="QLineEdit" name="usernameEdit"/>
+              <widget class="QLineEdit" name="usernameEdit">
+               <property name="font">
+                <font>
+                 <pointsize>10</pointsize>
+                </font>
+               </property>
+              </widget>
              </item>
             </layout>
            </item>
