@@ -84,7 +84,7 @@ border-radius: 25px;
 }</string>
       </property>
       <property name="currentIndex">
-       <number>0</number>
+       <number>1</number>
       </property>
       <widget class="QWidget" name="chatPage">
        <layout class="QVBoxLayout" name="verticalLayout_3">
@@ -214,6 +214,9 @@ border-radius: 25px;
                  <pointsize>10</pointsize>
                 </font>
                </property>
+               <property name="text">
+                <string>127.0.0.1</string>
+               </property>
               </widget>
              </item>
              <item row="1" column="1">
@@ -222,6 +225,9 @@ border-radius: 25px;
                 <font>
                  <pointsize>10</pointsize>
                 </font>
+               </property>
+               <property name="text">
+                <string>oyym</string>
                </property>
               </widget>
              </item>
