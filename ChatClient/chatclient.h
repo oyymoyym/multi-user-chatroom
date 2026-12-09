@@ -13,6 +13,7 @@ public:
 signals:
     void connected();
     void messageReceived(const QString &text);
+    void jsonReceived(const QJsonObject &docObj);
 
 
 private:
@@ -23,6 +24,7 @@ public slots:
     void sendMessage(const QString &text,const QString &type="message");
     void connectToServer(const QHostAddress &adress,quint16 port);
 
+    void disconnectFromHost();
 };
 
 #endif // CHATCLIENT_H
